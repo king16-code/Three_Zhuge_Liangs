@@ -1,0 +1,18 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/MemoryCaptures/
+/AssetCache/
+/[Bb]uild/
+/[Bb]uilds/
+# VS
+.vs/
+*.csproj
+*.sln
+*.suo
+*.user
+# Mac
+.DS_Store
